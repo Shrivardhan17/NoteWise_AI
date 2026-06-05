@@ -1,0 +1,11 @@
+streamlit
+groq
+pdfplumber
+PyPDF2
+reportlab
+faiss-cpu
+sentence-transformers
+numpy
+python-pptx
+gtts
+python-dotenv
